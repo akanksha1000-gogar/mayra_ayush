@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>मायरा निमंत्रण</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Kalam:wght@700&family=Hind:wght@400;500;600&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, devotional, festive Marwari family invitation
+   IDEA: the printed mayra card, opened through carved haveli doors
+   PICTURE: kalash with mango leaves, floral corners, scratch-off date
+   COLOUR and TYPE: card cream, maroon ink, gold, marigold accent, sage leaves; Rozha One + Kalam + Hind
+   LAYOUT: one centred card column, sections flowing like the printed card */
+:root{color-scheme:light;--bg:#f6e6d3;--card:#fdf3e7;--ink:#6e1f24;--gold:#b0803f;--mari:#e7782b;--leaf:#8fae8c;--soft:#7c5a4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Hind,"Noto Sans Devanagari",sans-serif;overflow-x:clip;text-align:center}
+body.locked{overflow:hidden;height:100vh}
+h1,h2,h3{margin:0;font-weight:400}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body class="locked">
+
+<style>
+#gate{position:fixed;inset:0;z-index:20;display:flex;perspective:1600px;cursor:pointer}
+.door{flex:1;position:relative;background:linear-gradient(180deg,#7a2328,#5a161b);transition:transform 1.6s cubic-bezier(.6,.05,.3,1);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.door.l{transform-origin:left center;border-right:2px solid #c99a55}
+.door.r{transform-origin:right center;border-left:2px solid #c99a55}
+.door::before{content:"";position:absolute;inset:18px;border:2px solid #c99a55;border-radius:999px 999px 8px 8px;opacity:.7}
+.door::after{content:"";position:absolute;inset:34px;border:1px dashed #c99a55;border-radius:999px 999px 6px 6px;opacity:.45}
+.door svg{width:min(70%,180px);opacity:.85}
+#gate.open .l{transform:rotateY(-105deg)}#gate.open .r{transform:rotateY(105deg)}
+#gate.gone{display:none}
+.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;width:min(78vw,330px);background:#fdf3e7;color:var(--ink);border-radius:18px;padding:26px 20px 22px;box-shadow:0 20px 50px #0006;transition:opacity .5s}
+#gate.open .seal{opacity:0}
+.seal small{display:block;color:var(--gold);letter-spacing:.04em}
+.seal h1{font-family:"Rozha One",serif;font-size:42px;line-height:1.1;margin:6px 0 2px}
+.seal .tap{margin-top:14px;display:inline-block;background:var(--ink);color:#fdf3e7;border-radius:999px;padding:10px 22px;font-weight:600;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{transform:scale(1.06)}}
+</style>
+<div id="gate" role="button" tabindex="0" aria-label="निमंत्रण खोलें">
+  <div class="door l"><svg viewBox="0 0 100 100"><g fill="none" stroke="#d8ad68" stroke-width="2"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="26"/><path d="M50 10v80M10 50h80M22 22l56 56M78 22L22 78"/></g><circle cx="50" cy="50" r="7" fill="#d8ad68"/></svg></div>
+  <div class="door r"><svg viewBox="0 0 100 100"><g fill="none" stroke="#d8ad68" stroke-width="2"><circle cx="50" cy="50" r="40"/><circle cx="50" cy="50" r="26"/><path d="M50 10v80M10 50h80M22 22l56 56M78 22L22 78"/></g><circle cx="50" cy="50" r="7" fill="#d8ad68"/></svg></div>
+  <div class="seal">
+    <small>।। श्री गणेशाय नमः ।।</small>
+    <h1>मायरा निमंत्रण</h1>
+    <div>चि. आयुष के शुभ विवाह पर</div>
+    <span class="tap">✦ निमंत्रण खोलें ✦</span>
+  </div>
+</div>
+
+<style>
+main{max-width:640px;margin:0 auto;background:var(--card);position:relative;overflow:hidden;box-shadow:0 0 60px #6e1f2420}
+.band{padding:clamp(28px,6vw,52px) clamp(18px,6vw,48px);position:relative}
+.top3{display:flex;justify-content:space-between;gap:8px;font-weight:600;font-size:14px;color:var(--ink)}
+.inv{color:var(--ink);font-weight:500;font-size:15px;line-height:1.7;margin-top:6px}
+.kalash{width:130px;margin:18px auto 4px;display:block}
+.title1{font-family:"Rozha One",serif;font-size:clamp(36px,9vw,48px);line-height:1.05}
+.title2{font-family:Kalam,cursive;font-size:clamp(52px,14vw,76px);line-height:1;color:var(--ink);margin-top:-4px}
+.corner{position:absolute;width:150px;pointer-events:none;opacity:.95}
+.c1{right:-34px;top:120px}.c2{left:-40px;bottom:-30px;transform:scaleX(-1) rotate(10deg)}
+.fade{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}
+.fade.in{opacity:1;transform:none}
+.hint{margin-top:22px;color:var(--soft);font-size:14px}
+.hint b{display:block;font-size:22px;animation:bob 1.4s infinite}
+@keyframes bob{50%{transform:translateY(6px)}}
+</style>
+<main>
+<section class="band" id="top">
+  <svg class="corner c1" viewBox="0 0 150 200" aria-hidden="true"><use href="#flora"/></svg>
+  <div class="top3"><span>जय गुरु चम्पक</span><span>जय गुरु प्रकाश</span></div>
+  <div class="inv">।। श्री गणेशाय नमः ।।<br>।। श्री अर्बुदा माताय नमः ।।</div>
+  <svg class="kalash" viewBox="0 0 130 130" aria-hidden="true">
+    <g fill="#8fae8c"><path d="M65 38C52 20 36 16 28 22c10 2 22 8 37 16z"/><path d="M65 38c13-18 29-22 37-16-10 2-22 8-37 16z"/><path d="M65 36c-4-14 0-26 0-30 0 4 4 16 0 30z"/></g>
+    <circle cx="65" cy="30" r="9" fill="#e7782b"/>
+    <path d="M45 44h40l-4 8H49z" fill="#b0803f"/>
+    <path d="M49 52h32c16 10 20 28 14 44-6 14-18 20-30 20s-24-6-30-20c-6-16-2-34 14-44z" fill="#b0803f"/>
+    <path d="M38 80h54" stroke="#6e1f24" stroke-width="3"/>
+    <text x="65" y="104" font-size="20" text-anchor="middle" fill="#fdf3e7" font-family="Hind">卐</text>
+    <path d="M40 120h50" stroke="#b0803f" stroke-width="4" stroke-linecap="round"/>
+  </svg>
+  <h1 class="title1">मायरा</h1>
+  <h2 class="title2">निमंत्रण</h2>
+  <div class="hint">नीचे स्क्रॉल करें<b>⌄</b></div>
+</section>
+
+<style>
+.hosts{font-family:"Yatra One",serif;font-size:clamp(22px,5.5vw,28px);color:var(--gold);line-height:1.3}
+.muted{color:var(--soft)}
+.groom{font-family:"Rozha One",serif;font-size:clamp(40px,11vw,58px);color:var(--gold);line-height:1.1;margin:14px 0 6px}
+.par{font-size:15.5px;color:var(--ink);line-height:1.7}
+.big{font-size:19px;margin-top:16px}
+.big strong{font-family:"Rozha One",serif;font-size:24px;font-weight:400}
+.rule{display:flex;align-items:center;gap:12px;justify-content:center;color:var(--gold);margin:6px 0 18px}
+.rule::before,.rule::after{content:"";height:1px;width:70px;background:currentColor;opacity:.6}
+</style>
+<section class="band fade">
+  <div class="rule">❖</div>
+  <div class="hosts">श्रीमती हीरादेवी – स्व. श्री मोहनलालजी गोठी</div>
+  <div class="muted" style="margin-top:6px;font-weight:600">अपने दोहिते</div>
+  <div class="groom">चि. आयुष</div>
+  <div class="par">(सुपौत्र स्व. श्रीमती मांगीदेवी – स्व. श्री लक्ष्मीचंदजी चौपड़ा)<br>(सुपुत्र श्रीमती संगीतादेवी – श्री मोतीलालजी चौपड़ा)</div>
+  <div class="big">के शुभ विवाह पर आयोजित <strong>मायरा प्रसंग</strong> पर<br>आपको सादर आमंत्रित करती हैं।</div>
+</section>
+
+<style>
+.scratch-wrap{position:relative;width:min(100%,360px);height:150px;margin:18px auto 0;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #6e1f2425}
+.date{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff8ee;border:2px solid var(--gold);border-radius:18px}
+.date .d{font-family:"Rozha One",serif;font-size:38px;line-height:1.1}
+.date .w{color:var(--gold);font-weight:600;font-size:19px}
+#sc{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab;transition:opacity .8s}
+#sc.done{opacity:0;pointer-events:none}
+.sub{color:var(--soft);font-size:14px;margin-top:10px}
+.cd{display:flex;justify-content:center;gap:10px;margin-top:22px;flex-wrap:wrap}
+.cd div{background:var(--ink);color:#fdf3e7;border-radius:12px;width:72px;padding:10px 0 6px}
+.cd b{display:block;font-size:26px;line-height:1;font-variant-numeric:tabular-nums}
+.cd span{font-size:13px;opacity:.85}
+</style>
+<section class="band fade" id="date">
+  <h3 class="hosts">एक छोटा सा सरप्राइज़ ✨</h3>
+  <div class="sub">शुभ तिथि जानने के लिए नीचे के कार्ड को खुरचें</div>
+  <div class="scratch-wrap">
+    <div class="date"><span class="d">10 जनवरी 2027</span><span class="w">रविवार</span></div>
+    <canvas id="sc" aria-label="तिथि देखने के लिए खुरचें"></canvas>
+  </div>
+  <div class="cd" id="cd" aria-live="polite"></div>
+</section>
+
+<style>
+.sched{max-width:420px;margin:18px auto 0;text-align:start}
+.row{display:grid;grid-template-columns:7.2em 1fr;gap:14px;align-items:baseline;padding:14px 4px;border-bottom:1px solid #b0803f55}
+.row .t{font-family:"Rozha One",serif;font-size:24px;color:var(--gold);white-space:nowrap;text-align:end}
+.row .n{font-weight:600;font-size:18px}
+.row .n small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.venue{margin:26px auto 0;background:#fff8ee;border:1px solid #b0803f66;border-radius:18px;padding:20px 18px;max-width:440px}
+.venue .v{font-family:"Yatra One",serif;font-size:22px;line-height:1.35}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:14px;padding:10px 20px;border-radius:999px;background:var(--ink);color:#fdf3e7;text-decoration:none;font-weight:600}
+.btn:focus-visible{outline:3px solid var(--mari);outline-offset:3px}
+.note{margin-top:14px;font-size:15px;color:var(--soft)}
+</style>
+<section class="band fade">
+  <div class="rule">कार्यक्रम</div>
+  <div class="sched">
+    <div class="row"><span class="t">4:00 बजे</span><span class="n">मायरा सांभेला<small>सायं</small></span></div>
+    <div class="row"><span class="t">5:00 बजे</span><span class="n">स्नेहिल भोज<small>सायं, 5:00 बजे से</small></span></div>
+  </div>
+  <div class="venue">
+    <div class="muted" style="font-weight:600">स्थान</div>
+    <div class="v">क्लब नरेश (राज रिसोर्ट)</div>
+    <div>नाकोड़ा रोड़, बालोतरा</div>
+    <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Club+Naresh+Raj+Resort+Nakoda+Road+Balotra" target="_blank" rel="noopener">📍 मैप में रास्ता देखें</a>
+    <div class="note">वाहन व्यवस्था भैरू भवन के पास से उपलब्ध रहेगी।</div>
+  </div>
+</section>
+
+<style>
+.names{font-family:"Yatra One",serif;color:var(--gold);font-size:clamp(19px,4.8vw,23px);line-height:1.5;margin-top:10px}
+.addr{margin-top:10px;font-weight:500}
+.addr a{color:var(--ink);font-weight:600;white-space:nowrap}
+.group{margin-top:30px}
+.group h3{font-family:"Rozha One",serif;font-size:30px;color:var(--gold)}
+.namaste{display:flex;justify-content:center;gap:18px;align-items:center;margin-top:8px}
+.namaste span{font-size:30px}
+</style>
+<section class="band fade">
+  <div class="rule">❖ निमंत्रक ❖</div>
+  <div class="names">हरकचन्द, माणकचन्द, कान्तीलाल, सुरेशकुमार, दिनेशकुमार, कमलेशकुमार, जयन्तिलाल, भरतकुमार गोठी (पायला वाला)</div>
+  <div class="addr">कंसारों का वास, बालोतरा<br>मो. <a href="tel:+919057577979">9057577979</a>, <a href="tel:+919413525200">9413525200</a></div>
+  <div class="group">
+    <div class="namaste"><span aria-hidden="true">🙏</span><h3>गोठी ग्रुप</h3><span aria-hidden="true">🙏</span></div>
+    <div>बालोतरा – अहमदाबाद – बैंगलोर – भीलवाड़ा</div>
+  </div>
+</section>
+
+<style>
+.cardimg{width:100%;max-width:420px;border-radius:12px;box-shadow:0 12px 34px #6e1f2430;margin-top:16px}
+.bye{font-family:Kalam,cursive;font-size:clamp(30px,8vw,40px);line-height:1.2;margin-top:28px}
+footer{padding:0 20px 46px}
+</style>
+<section class="band fade">
+  <svg class="corner c2" viewBox="0 0 150 200" aria-hidden="true"><use href="#flora"/></svg>
+  <div class="rule">निमंत्रण पत्रिका</div>
+  <img class="cardimg" src="card.jpg" alt="मायरा निमंत्रण पत्रिका – चि. आयुष, 10 जनवरी 2027">
+  <div class="bye">आपकी गरिमामयी उपस्थिति<br>प्रार्थनीय है 🙏</div>
+</section>
+<footer class="muted">आपके आगमन की प्रतीक्षा में – गोठी परिवार</footer>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<g id="flora">
+  <g fill="#8fae8c"><ellipse cx="90" cy="30" rx="10" ry="24" transform="rotate(35 90 30)"/><ellipse cx="120" cy="60" rx="9" ry="22" transform="rotate(70 120 60)"/><ellipse cx="70" cy="150" rx="9" ry="22" transform="rotate(-30 70 150)"/><ellipse cx="110" cy="175" rx="9" ry="22" transform="rotate(50 110 175)"/></g>
+  <path d="M150 20C110 60 100 130 120 200" stroke="#7d9b7a" stroke-width="3" fill="none"/>
+  <g transform="translate(110 95)"><g fill="#f3b3a0"><ellipse rx="9" ry="22" transform="rotate(0)"/><ellipse rx="9" ry="22" transform="rotate(45)"/><ellipse rx="9" ry="22" transform="rotate(90)"/><ellipse rx="9" ry="22" transform="rotate(135)"/></g><circle r="8" fill="#e7782b"/></g>
+  <g transform="translate(60 70) rotate(-20)"><path d="M-22 0a22 18 0 0 1 44 0z" fill="#e7782b"/><circle cx="-8" cy="-7" r="2" fill="#fff"/><circle cx="6" cy="-10" r="2" fill="#fff"/><circle cx="12" cy="-3" r="2" fill="#fff"/><rect x="-3" y="0" width="6" height="26" fill="#8a3b2e"/></g>
+</g></defs></svg>
+
+<script>
+{
+const gate=document.getElementById('gate');
+const openGate=()=>{if(gate.classList.contains('open'))return;gate.classList.add('open');document.body.classList.remove('locked');setTimeout(()=>gate.classList.add('gone'),1700);sizeScratch();};
+gate.addEventListener('click',openGate);
+gate.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGate();}});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+document.querySelectorAll('.fade').forEach(s=>io.observe(s));
+
+const sc=document.getElementById('sc');const ctx=sc.getContext('2d');let drawing=false,done=false,sized=false;
+function sizeScratch(){
+  if(done)return;const r=sc.getBoundingClientRect();if(!r.width)return;
+  const dpr=window.devicePixelRatio||1;sc.width=r.width*dpr;sc.height=r.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  const g=ctx.createLinearGradient(0,0,r.width,r.height);g.addColorStop(0,'#c99a55');g.addColorStop(.5,'#ecd197');g.addColorStop(1,'#b0803f');
+  ctx.globalCompositeOperation='source-over';ctx.fillStyle=g;ctx.fillRect(0,0,r.width,r.height);
+  ctx.fillStyle='#6e1f24';ctx.font='600 19px Hind, sans-serif';ctx.textAlign='center';ctx.fillText('✦ यहाँ खुरचें ✦',r.width/2,r.height/2+6);
+  sized=true;
+}
+const ro=new ResizeObserver(()=>{if(!done)sizeScratch();});ro.observe(sc);
+function pos(e){const r=sc.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top];}
+function scratch(e){if(!drawing||done)return;const[x,y]=pos(e);ctx.globalCompositeOperation='destination-out';ctx.beginPath();ctx.arc(x,y,22,0,Math.PI*2);ctx.fill();}
+let moves=0;
+sc.addEventListener('pointerdown',e=>{drawing=true;try{sc.setPointerCapture(e.pointerId)}catch(_){}scratch(e);});
+sc.addEventListener('pointermove',e=>{scratch(e);if(drawing&&++moves%12===0)check();});
+sc.addEventListener('pointerup',()=>{drawing=false;check();});
+function check(){
+  const d=ctx.getImageData(0,0,sc.width,sc.height).data;let clear=0,n=0;
+  for(let i=3;i<d.length;i+=64){n++;if(d[i]===0)clear++;}
+  if(clear/n>.45){done=true;sc.classList.add('done');petals();}
+}
+function petals(){
+  const cols=['#e7782b','#f3b3a0','#b0803f','#8fae8c','#6e1f24'];
+  for(let i=0;i<36;i++){const p=document.createElement('i');
+    p.style.cssText=`position:fixed;top:-20px;left:${Math.random()*100}vw;width:10px;height:14px;border-radius:50% 0;background:${cols[i%5]};z-index:30;pointer-events:none;transition:transform ${2.5+Math.random()*2}s linear,opacity 1s ${3}s`;
+    document.body.appendChild(p);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{p.style.transform=`translate(${(Math.random()-.5)*160}px,${innerHeight+60}px) rotate(${Math.random()*720}deg)`;p.style.opacity='0';}));
+    setTimeout(()=>p.remove(),5200);}
+}
+
+const target=new Date('2027-01-10T16:00:00+05:30').getTime();const cd=document.getElementById('cd');
+function tick(){
+  let s=Math.max(0,Math.floor((target-Date.now())/1000));
+  if(s===0){cd.innerHTML='<div style="width:auto;padding:10px 20px"><b style="font-size:20px">आज शुभ दिन है!</b></div>';return;}
+  const u=[[Math.floor(s/86400),'दिन'],[Math.floor(s%86400/3600),'घंटे'],[Math.floor(s%3600/60),'मिनट'],[s%60,'सेकंड']];
+  cd.innerHTML=u.map(([v,l])=>`<div><b>${v}</b><span>${l}</span></div>`).join('');
+}
+tick();setInterval(tick,1000);
+}
+</script>
+</body>
+</html>
