@@ -405,7 +405,7 @@ function petals(n){for(let i=0;i<n;i++){const p=document.createElement('i');cons
 const bgm=document.getElementById('bgm'),mbtn=document.getElementById('mbtn');let hasMusic=true;
 bgm.addEventListener('error',()=>{hasMusic=false;mbtn.hidden=true});
 bgm.addEventListener('playing',()=>{mbtn.hidden=false;setBtn()});bgm.addEventListener('pause',setBtn);
-const START=18,END=35,VOL=.3;let started=false;
+const START=18,END=37,VOL=.2;let started=false;
 bgm.addEventListener('timeupdate',()=>{const t=bgm.currentTime;if(t>=END){bgm.pause();bgm.volume=VOL;toStart();setBtn();return}if(t>END-2){bgm.volume=Math.max(0,VOL*(END-t)/2)}});
 function toStart(){try{if(bgm.duration&&bgm.duration>START)bgm.currentTime=START}catch(e){}}
 bgm.addEventListener('loadedmetadata',()=>{if(!started)toStart()});
