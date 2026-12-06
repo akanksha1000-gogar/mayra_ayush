@@ -6,7 +6,7 @@
 <title>Mayra Ceremony · Ayush</title>
 <meta name="description" content="You are warmly invited to the Mayra ceremony of Ayush. Open your invitation!">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Parisienne&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: royal, warm, celebratory Rajasthani family invitation
    IDEA: a wax-sealed maroon envelope from a haveli; inside, a gilded card
@@ -21,6 +21,7 @@ body.locked{overflow:hidden;height:100vh}
 body.locked .band{visibility:hidden}
 h1,h2,h3,p{margin:0;font-weight:400}
 .script{font-family:"Great Vibes",cursive;font-weight:400}
+.nm{font-family:Parisienne,"Great Vibes",cursive!important}
 .cap{font-family:Cinzel,serif;letter-spacing:.12em}
 .goldtxt{padding:0 .18em;background:linear-gradient(100deg,#b98a35,#f6dc94 40%,#c99a45 60%,#f3d98f);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -50,7 +51,8 @@ h1,h2,h3,p{margin:0;font-weight:400}
 .gc .who{font:700 clamp(13px,2.4vw,20px) Cinzel,serif;letter-spacing:.3em;color:#5e3d22;margin-top:6px}
 .gc .gname{font-size:clamp(40px,8vw,72px);line-height:1;color:#7a2a2a;margin-top:2px;text-shadow:0 2px 10px #fffa}
 .gc .fam2{font-size:clamp(11px,2vw,16px);margin-top:4px;color:#7a5a3a}
-.gc .bless{font-size:17px;color:#6b4a2b;margin-bottom:4px}
+.gc>div:first-child{margin-top:clamp(70px,19vh,190px)}
+.gc .bless{position:absolute;left:0;right:0;top:clamp(40px,7.5vh,70px);font-size:17px;color:#6b4a2b;margin-bottom:4px}
 .gbot{display:flex;flex-direction:column;align-items:center;gap:12px;pointer-events:auto}
 .wax{width:clamp(110px,20vw,170px);filter:drop-shadow(0 10px 14px #6b2a2066);transition:transform .5s}
 #gate.open .wax{transform:scale(1.25) rotate(-10deg)}
@@ -125,16 +127,14 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <div>
       <p class="bless">॥ Shri Ganeshaya Namah ॥</p>
       <h1 class="script">Join Our Celebration</h1>
-      <p class="who">MAYRA CEREMONY</p>
-      <p class="gname script">Ayush</p>
-      <p class="who fam2">GOTHI FAMILY</p>
+      
     </div>
     <div class="gbot">
       <svg class="wax" viewBox="0 0 140 140" aria-hidden="true">
         <g fill="#d4635b"><circle cx="70" cy="70" r="58"/><circle cx="70" cy="10" r="10"/><circle cx="112" cy="27" r="10"/><circle cx="130" cy="70" r="10"/><circle cx="112" cy="113" r="10"/><circle cx="70" cy="130" r="10"/><circle cx="28" cy="113" r="10"/><circle cx="10" cy="70" r="10"/><circle cx="28" cy="27" r="10"/><circle cx="92" cy="14" r="8"/><circle cx="126" cy="48" r="8"/><circle cx="126" cy="92" r="8"/><circle cx="92" cy="126" r="8"/><circle cx="48" cy="126" r="8"/><circle cx="14" cy="92" r="8"/><circle cx="14" cy="48" r="8"/><circle cx="48" cy="14" r="8"/></g>
         <circle cx="70" cy="70" r="44" fill="none" stroke="#b84a44" stroke-width="3"/>
         <circle cx="62" cy="60" r="40" fill="#e88a80" opacity=".25"/>
-        <text x="70" y="90" text-anchor="middle" font-family="Great Vibes, cursive" font-size="62" fill="#a63c37">A</text>
+        <text x="70" y="90" text-anchor="middle" font-family="Parisienne, cursive" font-size="64" fill="#a63c37">A</text>
         <path d="M96 52c8 4 10 12 6 18M96 52c-6 0-8 6-6 10" stroke="#a63c37" stroke-width="2" fill="none"/>
       </svg>
       <button id="env" type="button">✦ OPEN THE INVITATION ✦</button>
@@ -159,7 +159,7 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <rect width="1200" height="640" fill="url(#sky)"/>
     <rect width="1200" height="640" fill="url(#sun)"/>
     <g fill="#fff" opacity=".7" filter="url(#blur)"><ellipse cx="260" cy="150" rx="150" ry="34"/><ellipse cx="520" cy="230" rx="190" ry="30"/><ellipse cx="880" cy="170" rx="170" ry="36"/><ellipse cx="1050" cy="280" rx="140" ry="26"/><ellipse cx="160" cy="300" rx="120" ry="22"/></g>
-    <circle cx="600" cy="330" r="46" fill="#fff4dc" opacity=".85"/><g fill="none" stroke="#8a7a6a" stroke-width="2.5" stroke-linecap="round"><path d="M470 260q10-10 20 0q10-10 20 0"/><path d="M520 230q8-8 16 0q8-8 16 0"/><path d="M690 280q10-10 20 0q10-10 20 0"/><path d="M640 250q7-7 14 0q7-7 14 0"/><path d="M560 300q6-6 12 0q6-6 12 0"/></g>
+    <circle cx="600" cy="330" r="46" fill="#fff4dc" opacity=".85"/><g fill="none" stroke="#8a7a6a" stroke-width="2.5" stroke-linecap="round"><path d="M380 400q10-10 20 0q10-10 20 0"/><path d="M430 375q8-8 16 0q8-8 16 0"/><path d="M760 390q10-10 20 0q10-10 20 0"/><path d="M720 365q7-7 14 0q7-7 14 0"/><path d="M800 420q6-6 12 0q6-6 12 0"/></g>
     <path d="M0 470Q130 400 280 430T560 395T840 420T1200 400V600H0z" fill="#a9bfa4"/>
     <path d="M0 510Q160 450 340 490T700 470T1000 480T1200 470V600H0z" fill="#8eab88"/>
     <use href="#tree" x="140" y="470"/><use href="#tree" x="250" y="455"/><use href="#tree" x="390" y="490"/><use href="#tree" x="780" y="480"/><use href="#tree" x="1080" y="470"/>
@@ -187,6 +187,15 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <use href="#lotus" x="300" y="760"/><use href="#lotus" x="380" y="790"/><use href="#lotus" x="220" y="805"/><use href="#lotus" x="820" y="770"/><use href="#lotus" x="900" y="800"/><use href="#lotus" x="980" y="770"/><use href="#lotus" x="460" y="820"/><use href="#lotus" x="740" y="820"/>
   </svg>
 </div>
+<audio id="bgm" src="music.mp3" preload="auto"></audio>
+<button id="mbtn" type="button" aria-label="Music on or off" hidden>&#9835;</button>
+<style>
+#mbtn{position:fixed;right:16px;bottom:18px;z-index:35;width:54px;height:54px;border-radius:50%;border:2px solid #f3d98f;background:radial-gradient(circle at 35% 30%,#8a2433,#4a0b16);color:#f3d98f;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 8px 20px #0006;display:grid;place-items:center}
+#mbtn.on{animation:spin 6s linear infinite}
+#mbtn.off{opacity:.7}
+#mbtn.off::after{content:"";position:absolute;width:36px;height:3px;background:#f3d98f;transform:rotate(-45deg)}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
 <div id="petals" aria-hidden="true"></div>
 <style>
 #petals{position:fixed;inset:0;pointer-events:none;z-index:30;overflow:hidden}
@@ -209,25 +218,24 @@ h1,h2,h3,p{margin:0;font-weight:400}
 .arch::after{content:"";position:absolute;inset:9px;border:1px solid #d6a84e44;border-radius:inherit}
 .blessings{display:flex;justify-content:space-between;gap:10px;font:600 12px Cinzel,serif;letter-spacing:.1em;color:var(--gold2);max-width:520px;margin:0 auto}
 .inv{color:var(--gold2);font-style:italic;margin-top:10px;font-size:17px}
-.ganesh{width:92px;margin:22px auto 6px;display:block}
-.hero .kick{font:500 15px Cinzel,serif;letter-spacing:.3em;color:var(--gold2);margin-top:8px}
+.ganesh{width:clamp(56px,10vh,92px);margin:clamp(10px,2.5vh,22px) auto 4px;display:block}
+.hero .kick{font:700 clamp(28px,min(9vw,5.6vh),54px)/1.15 Cinzel,serif;letter-spacing:.06em;margin:clamp(6px,1.6vh,14px) 0 clamp(4px,1vh,10px);text-wrap:balance}
 .hero h2{font-size:clamp(78px,22vw,140px);line-height:.95;margin-top:6px}
 .hero .of{font-size:21px;font-style:italic;color:#f2e2c4}
-.hero .name{font:700 clamp(40px,11vw,64px)/1 Cinzel,serif;letter-spacing:.08em;margin-top:6px}
-.scroll{margin-top:30px;color:var(--gold2);font:500 13px Cinzel,serif;letter-spacing:.2em}
-.scroll b{display:block;font-size:24px;animation:bob 1.5s infinite}
+.hero .name{font-size:clamp(62px,min(24vw,12.5vh),140px);line-height:1.1;margin-top:0;padding-bottom:.12em}
+.scroll{position:absolute;left:0;right:0;bottom:clamp(34px,6vh,56px);margin:0;color:var(--gold2);font:600 clamp(16px,4.4vw,19px) Cinzel,serif;letter-spacing:.2em;z-index:2}
+.hero .wrap{position:static;padding-bottom:90px}
+.scroll b{display:block;font-size:32px;animation:bob 1.5s infinite}
 @keyframes bob{50%{transform:translateY(7px)}}
 </style>
 <section class="band maroon hero">
   <div class="arch"></div>
   <div class="wrap">
-    <div class="blessings"><span>Jai Guru Champak</span><span>Jai Guru Prakash</span></div>
     <p class="inv">॥ Shri Ganeshaya Namah ॥<br>॥ Shri Arbuda Mataye Namah ॥</p>
     <svg class="ganesh" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#d6a84e" stroke-width="2.2" stroke-linecap="round"><path d="M50 8c-6 6-6 12 0 16 6-4 6-10 0-16z"/><path d="M30 34c0-10 9-14 20-14s20 4 20 14"/><path d="M30 34c-12-2-20 6-16 18 4 9 12 8 16 4"/><path d="M70 34c12-2 20 6 16 18-4 9-12 8-16 4"/><path d="M30 34c0 14 8 22 20 22s20-8 20-22"/><path d="M50 56c0 12-6 18-14 20 6 4 14 0 16-8"/><circle cx="42" cy="38" r="1.8" fill="#d6a84e"/><circle cx="58" cy="38" r="1.8" fill="#d6a84e"/><path d="M28 74c6 12 38 12 44 0"/><path d="M22 92h56"/></g></svg>
-    <p class="kick">THE MAYRA CEREMONY</p>
-    <h2 class="script goldtxt">Mayra</h2>
+    <p class="kick goldtxt">Mayra Ceremony</p>
     <p class="of">celebrating the wedding of</p>
-    <p class="name goldtxt">AYUSH</p>
+    <p class="name script goldtxt nm">Ayush</p>
     <p class="scroll">SCROLL DOWN<b>⌄</b></p>
   </div>
 </section>
@@ -247,7 +255,7 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <p class="lead">With the blessings of the Almighty and our elders,</p>
     <p class="host">Smt. Hiradevi &amp; Late Shri Mohanlalji Gothi</p>
     <p class="lead">cordially invite you to the Mayra ceremony<br>on the auspicious wedding of their beloved grandson</p>
-    <p class="groom script">Ayush</p>
+    <p class="groom script nm">Ayush</p>
     <p class="lineage">Grandson of <b>Late Smt. Mangidevi &amp; Late Shri Laxmichandji Chopra</b><br>Son of <b>Smt. Sangitadevi &amp; Shri Motilalji Chopra</b></p>
     <svg class="orn" viewBox="0 0 180 20" aria-hidden="true"><path d="M0 10h70M110 10h70" stroke="currentColor"/><path d="M90 2l8 8-8 8-8-8z" fill="currentColor"/><circle cx="74" cy="10" r="2.5" fill="currentColor"/><circle cx="106" cy="10" r="2.5" fill="currentColor"/></svg>
     <p class="lead">Your gracious presence will make the <span class="mayra-word">Mayra</span> truly special.</p>
@@ -256,7 +264,7 @@ h1,h2,h3,p{margin:0;font-weight:400}
 
 <!-- SCRATCH DATE -->
 <style>
-.sec-title{font-size:clamp(46px,12vw,66px);line-height:1.05}
+.sec-title{font-family:Parisienne,"Great Vibes",cursive!important;font-size:clamp(42px,10.5vw,60px);line-height:1.15;padding:0 .1em}
 .sub{font:500 13px Cinzel,serif;letter-spacing:.2em;color:var(--gold2);margin-top:8px}
 .coins{display:flex;justify-content:center;gap:clamp(10px,4vw,22px);margin-top:30px}
 .coin{position:relative;width:min(100%,360px);aspect-ratio:1.7;border-radius:18px;background:var(--ivory);border:3px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--maroon);box-shadow:0 0 0 7px #d6a84e33,0 18px 40px #0007}
@@ -268,15 +276,15 @@ h1,h2,h3,p{margin:0;font-weight:400}
 .coin canvas.done{opacity:0;pointer-events:none}
 .day{margin-top:22px;font-size:24px;font-style:italic;color:var(--gold2);opacity:0;transition:opacity 1s}
 .day.show{opacity:1}
-.cd{display:flex;justify-content:center;gap:10px;margin-top:26px;flex-wrap:wrap}
-.cd div{border:1px solid #d6a84e88;border-radius:14px;width:76px;padding:12px 0 8px;background:#ffffff0d}
+.cd{display:flex;justify-content:center;gap:clamp(6px,2vw,10px);margin-top:26px;flex-wrap:wrap}
+.cd div{border:1px solid #d6a84e88;border-radius:14px;width:clamp(62px,18vw,76px);padding:12px 0 8px;background:#ffffff0d}
 .cd b{display:block;font:700 28px/1 Cinzel,serif;color:var(--gold2);font-variant-numeric:tabular-nums}
 .cd span{font-size:14px;color:#f2e2c4}
 </style>
 <section class="band maroon" id="date">
   <div class="wrap reveal">
     <h3 class="sec-title script goldtxt">A Little Surprise</h3>
-    <p class="sub">SCRATCH THE CARD TO REVEAL THE DATE</p>
+    <p class="sub">TAP OR SCRATCH TO REVEAL THE DATE</p>
     <div class="coins">
       <div class="coin"><span>SUNDAY</span><b>10 January</b><b class="yr">2027</b><span>4:00 PM ONWARDS</span><canvas></canvas></div>
     </div>
@@ -307,14 +315,12 @@ h1,h2,h3,p{margin:0;font-weight:400}
       <div class="ev">
         <svg viewBox="0 0 60 60" aria-hidden="true"><g fill="currentColor"><path d="M30 6c-5 8-5 14 0 18 5-4 5-10 0-18z"/><rect x="14" y="26" width="32" height="5" rx="2.5"/><path d="M17 31h26c5 7 6 15 2 21H15c-4-6-3-14 2-21z"/></g></svg>
         <h4>Mayra Sambhela</h4>
-        <p class="hi">Mayra ceremony</p>
-        <p class="tm">4:00 PM<small>in the evening</small></p>
+        <p class="tm">4:00 PM</p>
       </div>
       <div class="ev">
         <svg viewBox="0 0 60 60" aria-hidden="true"><g fill="currentColor"><path d="M8 34a22 22 0 0 1 44 0z"/><rect x="5" y="36" width="50" height="4" rx="2"/><circle cx="30" cy="10" r="3"/><rect x="28.5" y="10" width="3" height="4"/></g></svg>
-        <h4>Snehil Bhoj</h4>
-        <p class="hi">Dinner with family</p>
-        <p class="tm">5:00 PM<small>onwards</small></p>
+        <h4>Dinner</h4>
+        <p class="tm">5:00 PM<small>Onwards</small></p>
       </div>
     </div>
   </div>
@@ -335,16 +341,27 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <h3 class="sec-title script goldtxt">The Venue</h3>
     <div class="venue">
       <svg class="pin" viewBox="0 0 40 50" aria-hidden="true"><path d="M20 2C10 2 3 9 3 19c0 13 17 29 17 29s17-16 17-29C37 9 30 2 20 2z" fill="currentColor"/><circle cx="20" cy="19" r="7" fill="#5b0f1c"/></svg>
-      <h4 class="goldtxt">Club Naresh (Raj Resort)</h4>
-      <p>Nakoda Road, Balotra, Rajasthan</p>
-      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Club+Naresh+Raj+Resort+Nakoda+Road+Balotra" target="_blank" rel="noopener">GET DIRECTIONS</a>
+      <h4 class="goldtxt">Club Naresha (Raj Resort)</h4>
+      <p>Near Rajendra Dham, Nakoda Road, Balotra, Rajasthan 344022</p>
+      <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=Raj+Resort%2C+Near+Rajendra+Dham%2C+Nakoda+Road%2C+Balotra%2C+Rajasthan+344022&travelmode=driving" target="_blank" rel="noopener">📍 OPEN LOCATION</a>
       <p class="note">Transport will be available from near Bheru Bhawan.</p>
     </div>
   </div>
 </section>
 
+<!-- PHOTO -->
+<section class="band ivory">
+  <div class="wrap reveal">
+    <h3 class="sec-title script sec-dark">Our Family</h3>
+    <p class="sub2">AWAITING YOUR BLESSINGS</p>
+    <figure class="fam-photo"><img src="hosts.jpg" alt="The Gothi family hosts in wedding safas" loading="lazy"></figure>
+  </div>
+</section>
+
 <!-- HOSTS -->
 <style>
+.fam-photo{margin:28px auto 0;max-width:640px;padding:8px;background:linear-gradient(135deg,#c99a45,#f3d98f,#b0803f);border-radius:22px;box-shadow:0 16px 36px #5b0f1c33}
+.fam-photo img{display:block;width:100%;height:auto;border-radius:16px}
 .names{margin-top:24px;font:600 clamp(20px,4.8vw,25px)/1.55 "Cormorant Garamond",serif;color:var(--gold);text-wrap:balance;filter:brightness(.85)}
 .addr{margin-top:6px;color:var(--soft)}
 .phones{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:14px}
@@ -367,32 +384,24 @@ h1,h2,h3,p{margin:0;font-weight:400}
   </div>
 </section>
 
-<!-- CLOSING -->
-<style>
-.cardimg{width:100%;max-width:380px;border-radius:12px;border:4px solid var(--gold);box-shadow:0 20px 50px #000a;margin-top:26px}
-.bye{font-size:clamp(50px,13vw,76px);line-height:1.05;margin-top:40px}
-.foot{margin-top:14px;color:#f2e2c4;font-style:italic}
-details{margin-top:12px;color:var(--gold2)}
-summary{cursor:pointer;font:600 13px Cinzel,serif;letter-spacing:.15em;min-height:44px;display:inline-flex;align-items:center}
-</style>
-<section class="band maroon">
-  <div class="wrap reveal">
-    <h3 class="sec-title script goldtxt">The Invitation Card</h3>
-    <details>
-      <summary>VIEW ORIGINAL CARD (HINDI)</summary>
-      <img class="cardimg" src="card.jpg" alt="Original Hindi Mayra invitation card for Ayush, 10 January 2027">
-    </details>
-    <p class="bye script goldtxt">See you at the celebration</p>
-    <p class="foot">With warm regards — the Gothi Family 🙏</p>
-  </div>
-</section>
+
 
 <script>
 {
 const gate=document.getElementById('gate'),env=document.getElementById('env');
 const petalBox=document.getElementById('petals');const cols=['#f08a24','#f6b33c','#e2536b','#f3d98f','#c9283f'];
 function petals(n){for(let i=0;i<n;i++){const p=document.createElement('i');const d=4+Math.random()*4;p.style.cssText=`left:${Math.random()*100}vw;background:${cols[i%5]};animation-duration:${d}s;animation-delay:${Math.random()*1.5}s;--dx:${(Math.random()-.5)*200}px;--r:${Math.random()*900}deg`;petalBox.appendChild(p);setTimeout(()=>p.remove(),(d+2)*1000);}}
-function openGate(){if(gate.classList.contains('open'))return;gate.classList.add('open');document.body.classList.remove('locked');petals(40);setTimeout(()=>{gate.remove();coins.forEach(paint);},2000);}
+const bgm=document.getElementById('bgm'),mbtn=document.getElementById('mbtn');let hasMusic=true;
+bgm.addEventListener('error',()=>{hasMusic=false;mbtn.hidden=true});
+const START=78;let started=false;
+function toStart(){try{if(bgm.duration&&bgm.duration>START)bgm.currentTime=START}catch(e){}}
+bgm.addEventListener('loadedmetadata',()=>{if(!started)toStart()});
+bgm.addEventListener('ended',()=>{toStart();bgm.play().catch(()=>{})});
+function setBtn(){mbtn.classList.toggle('on',!bgm.paused);mbtn.classList.toggle('off',bgm.paused)}
+function noFile(){return !!bgm.error||bgm.networkState===3}
+function playMusic(){if(noFile())hasMusic=false;if(!hasMusic){mbtn.hidden=true;return}try{bgm.volume=.7;if(!started){started=true;if(bgm.currentTime<START)toStart()}const p=bgm.play();if(p&&p.then)p.then(()=>{mbtn.hidden=false;setBtn()}).catch(()=>{mbtn.hidden=noFile()||!hasMusic;setBtn()})}catch(e){}}
+mbtn.addEventListener('click',e=>{e.stopPropagation();if(bgm.paused){playMusic()}else{bgm.pause();setBtn()}});
+function openGate(){if(gate.classList.contains('open'))return;playMusic();gate.classList.add('open');document.body.classList.remove('locked');petals(40);setTimeout(()=>{gate.remove();coins.forEach(paint);},2000);}
 gate.addEventListener('click',openGate);
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
@@ -401,7 +410,7 @@ document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
 const coins=[...document.querySelectorAll('.coin canvas')];let revealed=0;
 function paint(c){if(c.dataset.done)return;const r=c.getBoundingClientRect();if(!r.width)return;const dpr=devicePixelRatio||1;c.width=r.width*dpr;c.height=r.height*dpr;const x=c.getContext('2d');x.setTransform(dpr,0,0,dpr,0,0);
   const g=x.createRadialGradient(r.width*.35,r.height*.3,4,r.width/2,r.height/2,r.width/2);g.addColorStop(0,'#fbe7a6');g.addColorStop(.6,'#d6a84e');g.addColorStop(1,'#9c7029');
-  x.globalCompositeOperation='source-over';x.fillStyle=g;x.fillRect(0,0,r.width,r.height);x.fillStyle='#5b0f1c';x.font='700 17px Cinzel, serif';x.textAlign='center';x.fillText('✦ SCRATCH HERE ✦',r.width/2,r.height/2+6);}
+  x.globalCompositeOperation='source-over';x.fillStyle=g;x.fillRect(0,0,r.width,r.height);x.fillStyle='#5b0f1c';x.font='700 17px Cinzel, serif';x.textAlign='center';x.fillText('✦ TAP TO REVEAL ✦',r.width/2,r.height/2+6);}
 const ro=new ResizeObserver(()=>coins.forEach(paint));coins.forEach(c=>ro.observe(c));
 coins.forEach(c=>{let down=false,moves=0;const x=c.getContext('2d');
   const at=e=>{const r=c.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
@@ -411,6 +420,7 @@ coins.forEach(c=>{let down=false,moves=0;const x=c.getContext('2d');
   c.addEventListener('pointerdown',e=>{down=true;try{c.setPointerCapture(e.pointerId)}catch(_){}rub(e)});
   c.addEventListener('pointermove',e=>{rub(e);if(down&&++moves%10===0)check()});
   c.addEventListener('pointerup',()=>{down=false;check()});
+  c.addEventListener('click',()=>{if(c.dataset.done)return;c.dataset.done=1;c.classList.add('done');if(++revealed===1){document.getElementById('day').classList.add('show');petals(60);}});
   c.addEventListener('pointercancel',()=>{down=false});
 });
 
