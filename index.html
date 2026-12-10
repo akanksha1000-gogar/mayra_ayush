@@ -406,10 +406,13 @@ const bgm=document.getElementById('bgm'),mbtn=document.getElementById('mbtn');le
 bgm.addEventListener('error',()=>{hasMusic=false;mbtn.hidden=true});
 bgm.addEventListener('playing',()=>{mbtn.hidden=false;setBtn()});bgm.addEventListener('pause',setBtn);
 const START=0,END=23,VOL=.7;let started=false;
-bgm.addEventListener('timeupdate',()=>{const t=bgm.currentTime;if(t>=END){bgm.pause();bgm.volume=VOL;toStart();setBtn();return}if(t>END-2){bgm.volume=Math.max(0,VOL*(END-t)/2)}});
+bgm.addEventListener('timeupdate',()=>{const t=bgm.currentTime;if(t>=END){bgm.pause();bgm.volume=VOL;setBtn();return}if(t>END-2){bgm.volume=Math.max(0,VOL*(END-t)/2)}});
 function toStart(){try{if(bgm.duration&&bgm.duration>START)bgm.currentTime=START}catch(e){}}
 bgm.addEventListener('loadedmetadata',()=>{if(!started)toStart()});
-bgm.addEventListener('ended',()=>{toStart();bgm.play().catch(()=>{})});
+bgm.addEventListener('ended',()=>{bgm.volume=VOL;setBtn()});
+function stopBg(){if(!bgm.paused){bgm.pause();setBtn()}}
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stopBg()});
+window.addEventListener('pagehide',stopBg);window.addEventListener('blur',()=>{if(document.hidden)stopBg()});
 function setBtn(){mbtn.classList.toggle('on',!bgm.paused);mbtn.classList.toggle('off',bgm.paused)}
 function noFile(){return !!bgm.error||bgm.networkState===3}
 function playMusic(){if(noFile())hasMusic=false;if(!hasMusic){mbtn.hidden=true;return}try{bgm.volume=VOL;started=true;if(bgm.currentTime<START||bgm.currentTime>=END-0.3)toStart();const p=bgm.play();if(p&&p.then)p.then(setBtn).catch(setBtn)}catch(e){}}
