@@ -187,7 +187,7 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <use href="#lotus" x="300" y="760"/><use href="#lotus" x="380" y="790"/><use href="#lotus" x="220" y="805"/><use href="#lotus" x="820" y="770"/><use href="#lotus" x="900" y="800"/><use href="#lotus" x="980" y="770"/><use href="#lotus" x="460" y="820"/><use href="#lotus" x="740" y="820"/>
   </svg>
 </div>
-<audio id="bgm" src="musicnew.mp3" preload="auto"></audio>
+<audio id="bgm" src="music1.mp3" preload="auto"></audio>
 <button id="mbtn" type="button" aria-label="Music on or off" hidden>&#9835;</button>
 <style>
 #mbtn{position:fixed;right:16px;bottom:18px;z-index:35;width:54px;height:54px;border-radius:50%;border:2px solid #f3d98f;background:radial-gradient(circle at 35% 30%,#8a2433,#4a0b16);color:#f3d98f;font-size:26px;line-height:1;cursor:pointer;box-shadow:0 8px 20px #0006;display:grid;place-items:center}
@@ -255,8 +255,8 @@ h1,h2,h3,p{margin:0;font-weight:400}
     <svg class="orn" viewBox="0 0 180 20" aria-hidden="true"><path d="M0 10h70M110 10h70" stroke="currentColor"/><path d="M90 2l8 8-8 8-8-8z" fill="currentColor"/><circle cx="74" cy="10" r="2.5" fill="currentColor"/><circle cx="106" cy="10" r="2.5" fill="currentColor"/></svg>
     <p class="lead">With the blessings of our beloved elders,</p>
     <div class="elders">
-      <figure class="elder"><img class="hd" src="hiradevi.jpg" alt="Smt. Hiradevi Gothi"></figure>
       <figure class="elder"><img class="ml" src="mohanlal.jpg" alt="Late Shri Mohanlalji Gothi"></figure>
+      <figure class="elder"><img class="hd" src="hiradevi.jpg" alt="Smt. Hiradevi Gothi"></figure>
     </div>
     <p class="host">Smt. Hiradevi &amp; Late Shri Mohanlalji Gothi</p>
     <p class="lead">cordially invite you to the Mayra ceremony<br>on the auspicious wedding of their beloved grandson</p>
@@ -405,7 +405,7 @@ function petals(n){for(let i=0;i<n;i++){const p=document.createElement('i');cons
 const bgm=document.getElementById('bgm'),mbtn=document.getElementById('mbtn');let hasMusic=true;
 bgm.addEventListener('error',()=>{hasMusic=false;mbtn.hidden=true});
 bgm.addEventListener('playing',()=>{mbtn.hidden=false;setBtn()});bgm.addEventListener('pause',setBtn);
-const START=28,END=38,VOL=.2;let started=false;
+const START=0,END=23,VOL=.7;let started=false;
 bgm.addEventListener('timeupdate',()=>{const t=bgm.currentTime;if(t>=END){bgm.pause();bgm.volume=VOL;toStart();setBtn();return}if(t>END-2){bgm.volume=Math.max(0,VOL*(END-t)/2)}});
 function toStart(){try{if(bgm.duration&&bgm.duration>START)bgm.currentTime=START}catch(e){}}
 bgm.addEventListener('loadedmetadata',()=>{if(!started)toStart()});
