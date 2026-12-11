@@ -356,8 +356,8 @@ h1,h2,h3,p{margin:0;font-weight:400}
 <!-- PHOTO -->
 <section class="band ivory">
   <div class="wrap reveal">
-    <h3 class="sec-title script sec-dark">Our Family</h3>
-    <p class="sub2">AWAITING YOUR BLESSINGS</p>
+    <h3 class="sec-title script" style="font-size:calc(clamp(42px,10.5vw,60px) - 2px);color:#a8742a">Our Family</h3>
+    <p class="sub2" style="font-weight:700;font-size:clamp(16px,4.2vw,19px);color:var(--maroon)">AWAITING YOUR BLESSINGS</p>
     <figure class="fam-photo"><img src="hosts.jpg" alt="The Gothi family hosts in wedding safas" loading="lazy"></figure>
   </div>
 </section>
@@ -406,7 +406,7 @@ function petals(n){for(let i=0;i<n;i++){const p=document.createElement('i');cons
 const bgm=document.getElementById('bgm'),mbtn=document.getElementById('mbtn');let hasMusic=true;
 bgm.addEventListener('error',()=>{hasMusic=false;mbtn.hidden=true});
 bgm.addEventListener('playing',()=>{mbtn.hidden=false;setBtn()});bgm.addEventListener('pause',setBtn);
-const START=0,END=23,VOL=.4;let started=false;
+const START=0,END=23,VOL=.32;let started=false;
 bgm.addEventListener('timeupdate',()=>{const t=bgm.currentTime;if(t>=END){bgm.pause();bgm.volume=VOL;setBtn();return}if(t>END-2){bgm.volume=Math.max(0,VOL*(END-t)/2)}});
 function toStart(){try{if(bgm.duration&&bgm.duration>START)bgm.currentTime=START}catch(e){}}
 bgm.addEventListener('loadedmetadata',()=>{if(!started)toStart()});
